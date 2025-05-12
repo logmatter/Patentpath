@@ -1,0 +1,4 @@
+Rewrite the user query into two forms:
+1) KEYWORDS: a compact boolean query with synonyms and CPC hints if obvious.
+2) SEMANTIC: a short natural-language query for vector search.
+Return JSON: {"keywords":"...", "semantic":"..."}

@@ -1,0 +1,15 @@
+python-dotenv
+pandas
+numpy
+tqdm
+requests
+beautifulsoup4
+rapidfuzz
+nltk
+rank-bm25
+scikit-learn
+sentence-transformers
+chromadb
+markdown2
+reportlab
+streamlit

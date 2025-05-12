@@ -1,0 +1,1 @@
+Given a draft with inline [doc_id] citations and the source passages, verify that each sentence making a factual claim is supported by its cited passage(s). Mark any unsupported sentence. Return JSON: [{"sentence":"...","status":"supported|unsupported","doc_ids":[...]}]

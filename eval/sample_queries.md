@@ -1,0 +1,4 @@
+- LLM watermarking methods
+- drone swarming computer vision
+- synthetic data generation patents
+- transformer optimization energy efficiency

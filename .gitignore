@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+index/
+data/processed/
+reports/*.pdf
+*.parquet
+.env
+
+MIT License
+Copyright (c) 2025 Jessica J Montgomery
+...

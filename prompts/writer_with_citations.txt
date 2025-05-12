@@ -1,0 +1,6 @@
+Write a concise brief using only the provided passages. Every claim must include at least one inline citation in the form [doc_id]. Structure:
+- Executive Summary (3–4 sentences)
+- Key Insights (bullets, each with citations)
+- Risks & Limitations
+- Conclusion
+If evidence is insufficient for a claim, say so.
